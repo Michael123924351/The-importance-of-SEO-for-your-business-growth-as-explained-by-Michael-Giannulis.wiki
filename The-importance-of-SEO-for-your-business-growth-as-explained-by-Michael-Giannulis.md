@@ -16,7 +16,7 @@ Many brands realize that they require SEO for digital marketing. It is a tool ut
 
 • **SEO is an economical option**: according to [Mike Giannulis](https://www.eofire.com/podcast/michaelgiannulis/), SEO does not require a considerable investment. In comparison to other digital tools and equipment, SEO is a cheap option. An exemplary implementation of SEO will draw benefits for your organization with little investment.
 
-•** It is not a short term strategy**: SEO is a long term strategy utilized by business entrepreneurs for getting in touch with their target buyers. It is always best to follow the recent trends and changes in the market scenario. Intense SEO recommendations will help to increase the digital visibility of an enterprise.
+•**It is not a short term strategy**: SEO is a long term strategy utilized by business entrepreneurs for getting in touch with their target buyers. It is always best to follow the recent trends and changes in the market scenario. Intense SEO recommendations will help to increase the digital visibility of an enterprise.
 
 By implementing quality SEO on your brand's website, you will stand to gain. It is a new age marketing technique that plays an essential role in the brand's digital presence. It is imperative amid growing competition on the digital platform to know quality SEO tactics. 
 
